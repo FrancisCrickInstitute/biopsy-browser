@@ -69,3 +69,9 @@ Burrell A, Lawson M, Ronchi P, Xiong X, Albers J, McLean A, Willicombe M, Moran 
 ## Contributing data
 
 To contribute data to this resource, please open an issue in this repository.
+
+## License
+
+The contents of this repository are licensed under the [Creative Commons Attribution 4.0 International License (CC-BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [LICENSE](LICENSE).
+
+The repository currently contains no code. If code (e.g. processing or analysis scripts) is added in future, it should be released under a separate open-source software licence, such as MIT or BSD-3-Clause, and this section should state which licence covers which files.
