@@ -1,6 +1,9 @@
+[![medRxiv](https://img.shields.io/badge/medRxiv-2025.08.29.25334660-blue)](https://doi.org/10.1101/2025.08.29.25334660)
+
 # BiopsyBrowser
 
 This repository contains the [MoBIE](https://github.com/mobie/mobie) project for the BiopsyBrowser, a resource for exploring biopsy image data and the segmentations and tables derived from it.
+For details, see [A nanopathology pipeline for clinical research across scales using human tissue](https://www.medrxiv.org/content/10.1101/2025.08.29.25334660v1).
 MoBIE is a platform for exploring and sharing multi-modal big image data.
 
 > **Status:** work in progress. The MoBIE project files have not been added yet, and the remote OME-Zarr URLs are not yet minted: every `TODO-OME-ZARR-URL` below is a placeholder.
@@ -59,7 +62,9 @@ As in the [PlatyBrowser](https://github.com/mobie/platybrowser-project), changes
 
 ## Citation
 
-TODO: add the publication or DOI to cite when using this resource.
+If you use this resource, please cite:
+
+Burrell A, Lawson M, Ronchi P, Xiong X, Albers J, McLean A, Willicombe M, Moran L, Hounsome J, Jones M, Ross G, de Folter J, Hartley M, Uhlmann V, Strange A, Schwab Y, Duke E, Roufosse C, Collinson L. A nanopathology pipeline for clinical research across scales using human tissue. *medRxiv* (2025). [doi:10.1101/2025.08.29.25334660](https://doi.org/10.1101/2025.08.29.25334660)
 
 ## Contributing data
 
