@@ -1,0 +1,10 @@
+{
+  "datasets": [
+    "EM04652_02",
+    "EM04654"
+  ],
+  "defaultDataset": "EM04652_02",
+  "description": "Biopsy Browser: correlative multimodal imaging (X-ray HiTT, confocal, autofluorescence, SBF-SEM) of human kidney biopsies",
+  "references": [],
+  "specVersion": "0.3.0"
+}
